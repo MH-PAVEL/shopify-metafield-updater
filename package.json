@@ -1,5 +1,5 @@
 {
-  "name": "evoke-shopify-metafield-automator",
+  "name": "shopify-metafield-automator",
   "version": "1.0.0",
   "description": "Automated Shopify metafield processor with batch processing and progress tracking",
   "main": "index.js",
